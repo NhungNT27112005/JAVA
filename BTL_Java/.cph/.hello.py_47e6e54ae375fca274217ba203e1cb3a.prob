@@ -1,0 +1,1 @@
+{"name":"Local: hello","url":"d:\\Mycode\\BTL_Java\\hello.py","tests":[{"id":1759633371291,"input":"5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Mycode\\BTL_Java\\hello.py","group":"local","local":true}
